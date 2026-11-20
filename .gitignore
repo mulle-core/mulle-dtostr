@@ -49,3 +49,4 @@ REVIEW.md
 *.workspace
 *.*-workspace
 *.old
+BUGREPORT-*.md
