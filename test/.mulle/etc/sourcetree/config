@@ -1,0 +1,1 @@
+mulle-dtostr;${MULLE__DTOSTR_NODETYPE:-tar};no-all-load,no-cmake-loader,no-cmake-searchpath,no-import;6CA382B2-71B3-446E-8B8D-469E4C56C288;${MULLE__DTOSTR_URL:-https://github.com/mulle-core/mulle-dtostr/archive/${MULLE_TAG}.tar.gz};${MULLE__DTOSTR_BRANCH};${MULLE__DTOSTR_TAG:-latest-0.2};;
