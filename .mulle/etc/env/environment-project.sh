@@ -45,3 +45,21 @@ export PROJECT_ASSET_DIR="asset"
 #
 #
 export PROJECT_LICENSE="MIT"
+#
+#
+#
+export TEST_PROJECT_URL="/home/src/release/mulle-objc-0.40/mulle-core"
+
+
+#
+#
+#
+export TEST_PROJECT_NODETYPE="git"
+
+
+#
+#
+#
+export TEST_PROJECT_TAG=""
+
+

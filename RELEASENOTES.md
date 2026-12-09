@@ -2,8 +2,7 @@
 
 
 
-* ``mulle_dtostr`` now produces correct results on platforms without a native 128-bit integer type (the `umul128` fallback counted the high half of `p0` twice)
-* NaN sign handling in tests is now deterministic across compilers
+* Point the mulle-sde install link to https://mulle-sde.github.io/
 
 ## 0.2.0
 
