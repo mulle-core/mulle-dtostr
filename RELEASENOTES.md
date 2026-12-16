@@ -1,3 +1,10 @@
+### 0.2.2
+
+
+
+
+* Point the mulle-sde install link to https://mulle-sde.github.io/
+
 ### 0.2.1
 
 
